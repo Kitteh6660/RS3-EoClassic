@@ -1,0 +1,7 @@
+{
+    "name": "EoClassic",
+    "description": "Displays HP and damage in Classic values while on EoC combat by removing one displayed digit.",
+    "version": "0.4.2",
+    "contactEmailAddress": "sylvainkittens@gmail.com",
+	"hasRibbonIcon": true
+}
